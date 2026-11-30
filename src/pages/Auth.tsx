@@ -210,7 +210,7 @@ const Auth = () => {
                             id="teacherRequest"
                             checked={wantsTeacher}
                             onCheckedChange={(checked) => setWantsTeacher(checked === true)}
-                            className="mt-0.5"
+                            className="mt-0.5 w-6 rounded"
                           />
                           <div>
                             <Label htmlFor="teacherRequest" className="cursor-pointer font-normal">
